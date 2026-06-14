@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "des-attack"
+version = "0.1.0"
+description = "一个用于练习的 DES-CBC 实现项目"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pycryptodome>=3.23.0",
+]
